@@ -1,0 +1,42 @@
+### Streamlined Knowledge Base for Neuro-Advocacy Chatbot (January 2026 Update)
+
+This aggregated knowledge base is compiled from current online sources (e.g., NDIS.gov.au, Victorian Education Dept., advocacy reports) as of January 2026. It focuses on Victorian neurodiverse families (autism, ADHD), emphasizing practical, up-to-date info on eligibility, funding, applications, challenges, and supports. Key change: From July 2026, Thriving Kids program diverts mild-moderate cases (under 8) from NDIS; higher needs remain NDIS-eligible. Save as `knowledge_base_2026.txt` for chatbot integration—keep concise for quick referencing.
+
+#### NDIS Eligibility for Neurodiverse Children (Autism, ADHD, etc.)
+- **Age & Residency**: Under 65 (kids often under 9 for early intervention). Australian citizen/resident in Victoria; not means-tested.
+- **Disability Criteria**: Permanent impairment substantially reducing function in ≥1 area: communication, social interaction, learning, self-care, mobility, self-management. Autism/ADHD qualifies if impacts daily life (e.g., sensory issues, emotional regulation).
+- **Autism-Specific**: Level 2-3 ASD often meets criteria (List A); Level 1 may if substantial needs. Diagnosis by specialist (paediatrician, psychiatrist, psychologist, multidisciplinary team).
+- **ADHD-Specific**: Not always covered alone; must show permanent/significant impact. Often co-occurs with autism/other for eligibility.
+- **Evidence Needed**: Diagnosis report, functional assessments (e.g., impacts on school/social). For delay (under 6): NDIS Supporting Evidence Form.
+- **2026 Updates**: From July 2026, Thriving Kids for mild-moderate autism/delay (under 8); higher needs stay NDIS. Half of new entrants under 9 have autism/delay.
+
+#### Victorian School Funding & Support (PSD/Disability Inclusion)
+- **PSD (Phasing Out by 2025-2027)**: Supplementary funding for moderate-severe disabilities (7 categories: intellectual, physical, autism). Schools apply; ~7,000 approvals/year. Inconsistent for ADHD without co-conditions.
+- **Disability Inclusion (Fully Rolled Out 2021-2025)**: Tiered model replaces PSD. Tier 1: Base resources. Tier 2: School-level (varied by area). Tier 3: Student-specific (up to $51K; no diagnosis needed if functional needs shown via Profile meeting).
+- **Transition Funding**: For PSD-to-DI shift; e.g., PSD Level 5 ($55K) gets $51K Tier 3 + $4K top-up in 2026.
+- **Specialist Schools**: For high-needs; eligibility via behaviors/impairments. Inclusive adjustments required under DDA.
+- **NDIS-School Overlap**: NDIS for personal supports; schools for education. Navigators coordinate; no double-funding.
+- **Additional Supports**: $320M in 2025/26 for rollout; includes transport ($33M), accessible buildings ($9M), early intervention for non-residents.
+
+#### Application Templates & Guides
+- **NDIS Access Request**: Online form/PDF (Applying to NDIS booklet). Include diagnosis, functional reports, goals. Early Childhood Approach (under 9): Supporting Evidence Form. Submit via phone (1800 800 110), email (enquiries@ndis.gov.au), or post (PO Box 700, Canberra ACT 2601).
+- **Funding Plans**: Personalized—core (daily), capacity-building (therapies like OT/speech), capital (equipment). Autism examples: social skills, sensory aids.
+- **Appeals**: If denied, Administrative Appeals Tribunal (AAT); add evidence on impacts.
+- **Carer/Impact Statement**: Optional template to describe daily supports/needs; strengthens application.
+- **2026 Changes**: I-CAN assessment from mid-2026 simplifies evidence; no specialist reports needed for some.
+
+#### Common Challenges & Case Studies
+- **Advocacy Barriers**: 35%+ autistic families face school enrollment refusals; 10-week waits for DI funding, teacher training gaps lead to bullying/suspensions. Neurodiverse girls/minorities overlooked due to biases.
+- **Mental Health Toll**: Parents report exhaustion from "educating schools"; violence/abuse in 1/3 cases. Stigma in healthcare; LGBTIQA+ neurodiverse face dual barriers.
+- **Community Inclusion**: Sensory overload, public judgment restrict outings; lack of neuroaffirming supports (e.g., masking avoidance). Regional/remote access worse for First Nations/multicultural families.
+- **Parent Stories**: One mum switched schools after breakdowns; another appealed PSD denial for ADHD+anxiety with added evidence. Systemic: NDIS-school handoffs inconsistent; Thriving Kids transition fears (e.g., less funding for mild cases).
+- **Emerging Issues (2026)**: Thriving Kids rollout may exclude some; calls for co-design with families, neuroaffirming approaches.
+
+#### Local Legal Aid & Advocacy Orgs in Melbourne
+- **Disability Discrimination Legal Service (DDLS)**: Free advice on discrimination/harassment; 247-251 Flinders Lane, Melbourne. Ph: (03) 9654-8644.
+- **AED Legal Centre**: NDIS appeals, education/employment discrimination; Suite 302, 2-26 Elizabeth St, Melbourne. Ph: (03) 9639-4333.
+- **Victorian Legal Aid (VLA)**: General legal help, NDIS referrals; Level 9, 570 Bourke St, Melbourne. Ph: 1300 792 387.
+- **Villamanta Disability Rights Legal Service**: Disability justice issues; statewide but Geelong-based, serves Melbourne. Ph: 1800 014 111.
+- **Others**: Action on Disability Within Ethnic Communities (ADEC); Deaf Victoria; VALID (systemic advocacy); use Disability Advocacy Finder for specifics.
+
+This base is now more compact (reduced redundancy) and current—test in your chatbot code by updating the file. For easier integration, add user-submission prompts in the bot to append new cases dynamically. If needed, we can refine the Python code for better handling of updates!
